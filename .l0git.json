@@ -1,0 +1,11 @@
+{
+  "gate_options": {
+    "large_file_tracked": {
+      "exclude_paths": [
+        "blacklist.10k.json",
+        "dataset.20k.json",
+        "whitelist.10k.json"
+      ]
+    }
+  }
+}
